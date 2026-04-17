@@ -1,0 +1,16 @@
+einops
+matplotlib
+numpy
+opencv_python
+PyYAML
+torch
+torchvision
+torchmetrics
+tqdm
+pandas
+opencv-python
+plotly
+plyfile
+nbformat
+wandb
+
