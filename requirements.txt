@@ -13,4 +13,4 @@ plotly
 plyfile
 nbformat
 wandb
-
+scikit-image
