@@ -14,3 +14,8 @@ plyfile
 nbformat
 wandb
 scikit-image
+transformers
+cog
+gdown
+pycocoevalcap
+seaborn
