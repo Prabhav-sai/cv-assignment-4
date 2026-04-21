@@ -19,3 +19,4 @@ cog
 gdown
 pycocoevalcap
 seaborn
+datasets
